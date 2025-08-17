@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nando7 - Notícias</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #ff1493, #ff8c00, #ffff00, #00ff7f, #1e90ff, #8a2be2, #ee82ee);
+      background-size: 400% 400%;
+      animation: rainbowBG 20s ease infinite;
+      color: #fff;
+    }
+
+    @keyframes rainbowBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 1.5rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      border-bottom: 3px solid #fff;
+    }
+
+    header img {
+      height: 60px;
+      border-radius: 50%;
+      margin-right: 1rem;
+    }
+
+    header h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 2.5rem;
+      color: #fff;
+    }
+
+    nav {
+      margin-top: 1rem;
+      width: 100%;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: rgba(255, 255, 255, 0.15);
+      padding: 2rem;
+      border-radius: 15px;
+      margin-bottom: 2rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: rgba(0, 0, 0, 0.8);
+      font-size: 1rem;
+    }
+
+    footer p {
+      margin: 0.3rem 0;
+    }
+
+    .emoji {
+      font-size: 1.3rem;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://media.discordapp.net/attachments/1406635899466547260/1406725942898069585/490541556_17843483832469939_4517838218674119644_n.png?ex=68a38320&is=68a231a0&hm=09fd407ad24d01d032c5fd7fd9e39c057c3efe1f7de704c8df664c3d935d1d9b&=&format=webp&quality=lossless&width=350&height=350" alt="Logo Nando7" />
+    <h1>Nando7 - Notícias 🏳️‍🌈</h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">LGBTQ+</a>
+      <a href="#">Esportes</a>
+      <a href="#">Tecnologia</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>🌈 Parada LGBTQ+ em São Paulo atrai milhões!</h2>
+      <p>Evento histórico reúne diversidade, alegria e luta por direitos. Veja fotos incríveis da festa colorida, que iluminou a Avenida Paulista!</p>
+    </div>
+
+    <div class="card">
+      <h2>🇧🇷 Brasil vence mais uma nas Eliminatórias</h2>
+      <p>Com golaço de falta, Seleção Brasileira garante liderança! Neymar e companhia deram show em campo — confira os destaques.</p>
+    </div>
+
+    <div class="card">
+      <h2>💻 Inteligência Artificial domina o noticiário</h2>
+      <p>IA está revolucionando tudo — do mercado de trabalho até as artes. Entenda os impactos e veja os projetos mais incríveis da atualidade.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 <strong>Nando7 - Notícias</strong></p>
+    <p>Feito com muito amor e glitter <span class="emoji">✨🏳️‍🌈💖</span></p>
+  </footer>
+</body>
+</html>
